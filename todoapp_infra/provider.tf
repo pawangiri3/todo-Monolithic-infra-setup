@@ -6,18 +6,18 @@ terraform {
       version = "4.57.0"
     }
   }
-  # backend "azurerm" {
-  #   resource_group_name = "value"
-  #   storage_account_name = "value"
-  #   container_name = "value"
-  #   key = "value" 
-  # }
+  backend "azurerm" {
+    resource_group_name  = "Do_not_delete_rg"
+    storage_account_name = "donotdelete2025"
+    container_name       = "fstate"
+    key                  = "terraform.tfstate"
+  }
 }
 
 provider "azurerm" {
   features {
 
   }
-  subscription_id = "af6aa2e9-539c-4948-b07c-d9aef5cc7c92"
+  subscription_id = "5e64f8c3-b1db-4f40-92f0-6b75ecdd1603"
   # Configuration options
 }
